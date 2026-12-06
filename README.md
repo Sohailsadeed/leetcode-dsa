@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0239-sliding-window-maximum) |
 | [0410-split-array-largest-sum](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0540-single-element-in-a-sorted-array) |
+| [0735-asteroid-collision](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0735-asteroid-collision) |
 | [0875-koko-eating-bananas](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0875-koko-eating-bananas) |
 | [0930-binary-subarrays-with-sum](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0992-subarrays-with-k-different-integers) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0402-remove-k-digits) |
+| [0735-asteroid-collision](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0735-asteroid-collision) |
 | [2104-sum-of-subarray-ranges](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/2104-sum-of-subarray-ranges) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -284,4 +286,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0084-largest-rectangle-in-histogram) |
+## Simulation
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0735-asteroid-collision) |
 <!---LeetCode Topics End-->
