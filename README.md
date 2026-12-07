@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0402-remove-k-digits) |
 | [0735-asteroid-collision](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0735-asteroid-collision) |
+| [0901-online-stock-span](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0901-online-stock-span) |
 | [2104-sum-of-subarray-ranges](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/2104-sum-of-subarray-ranges) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0232-implement-queue-using-stacks) |
+| [0901-online-stock-span](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0901-online-stock-span) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0402-remove-k-digits) |
+| [0901-online-stock-span](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0901-online-stock-span) |
 | [2104-sum-of-subarray-ranges](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/2104-sum-of-subarray-ranges) |
 ## Range Minimum/Maximum Query
 |  |
@@ -290,4 +293,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0735-asteroid-collision) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Sohailsadeed/leetcode-dsa/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
